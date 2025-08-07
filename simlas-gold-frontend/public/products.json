@@ -1,0 +1,26 @@
+[
+  {
+    "name": "Elegant Gold Necklace",
+    "description": "A beautiful gold necklace, crafted with the finest materials and attention to detail.",
+    "price": "$499.99",
+    "image": "/images/elegant-gold-necklace.jpg",
+    "category": "necklaces",
+    "featured": true
+  },
+  {
+    "name": "Exquisite Diamond Ring",
+    "description": "An exquisite diamond ring, featuring a stunning solitaire diamond set in a classic gold band.",
+    "price": "$1299.99",
+    "image": "/images/exquisite-diamond-ring.jpg",
+    "category": "rings",
+    "featured": true
+  },
+  {
+    "name": "Chic Gold Bracelet",
+    "description": "A chic and stylish gold bracelet, perfect for adding a touch of luxury to your everyday look.",
+    "price": "$799.99",
+    "image": "/images/chic-gold-bracelet.jpg",
+    "category": "bracelets",
+    "featured": true
+  }
+]
